@@ -1,0 +1,44 @@
+{
+  "raw_row_count": 1452,
+  "cleaned_row_count": 1392,
+  "rows_removed_total": 60,
+  "duplicates": {
+    "exact_duplicates_removed": 34,
+    "order_id_conflicts_removed": 18,
+    "total_duplicates_removed": 52
+  },
+  "missing_values": {
+    "missing_before": {
+      "customer_age": 84,
+      "unit_price": 35,
+      "discount_pct": 56,
+      "shipping_cost": 67,
+      "payment_method": 63,
+      "satisfaction_score": 105
+    },
+    "missing_after": {},
+    "invalid_ages_corrected": 10,
+    "invalid_quantity_rows_removed": 8
+  },
+  "outliers": {
+    "total_outlier_rows_flagged": 44,
+    "details": {
+      "unit_price": {
+        "method": "Category IQR (1.5x)",
+        "rows_capped": 28
+      },
+      "shipping_cost": {
+        "method": "Global IQR (1.5x)",
+        "upper_bound": 21.42,
+        "rows_capped": 16
+      }
+    }
+  },
+  "kpis": {
+    "total_revenue": 359742.11,
+    "total_profit": 97946.56,
+    "avg_order_value": 258.44,
+    "avg_satisfaction": 4.2,
+    "total_units_sold": 3467
+  }
+}
